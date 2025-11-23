@@ -1,0 +1,25 @@
+Sno,Name,Age,Headache,Muscle-pain,Temperature,Fever
+1,A,20,No,Yes,High,1
+2,B,21,,Yes,Very High,0
+3,C,22,No,No,Normal,0
+4,D,20,No,Yes,Normal,0
+5,E,,Yes,Yes,High,1
+6,F,19,Yes,No,High,1
+7,G,20,Yes,Yes,Very High,1
+8,H,21,No,No,Normal,0
+9,I,,Yes,Yes,High,1
+10,J,20,,,,1
+11,K,21,No,Yes,Normal,0
+12,L,,Yes,No,Very High,1
+13,A,20,No,Yes,High,1
+14,B,21,,Yes,Very High,0
+15,C,22,No,No,Normal,0
+16,D,20,No,Yes,Normal,0
+17,E,,Yes,Yes,High,1
+18,F,19,Yes,No,High,1
+19,G,20,Yes,Yes,Very High,1
+20,H,21,No,No,Normal,0
+21,I,,Yes,Yes,High,1
+22,J,20,,,,1
+23,K,21,No,Yes,Normal,0
+24,L,,Yes,No,Very High,1
